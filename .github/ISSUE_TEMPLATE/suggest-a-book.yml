@@ -1,0 +1,40 @@
+name: Suggest a Book
+description: Suggest a book for the Digital Identity Open Tech Bookclub
+title: "[Book Suggestion]: "
+labels: ["suggestion"]
+body:
+  - type: input
+    id: book-title
+    attributes:
+      label: Book Title
+      placeholder: e.g. A Philosophy of Software Design
+    validations:
+      required: true
+  - type: input
+    id: book-link
+    attributes:
+      label: Link to Reference
+      description: Wikipedia, publisher page, bookshop.org etc.
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: interest
+    attributes:
+      label: Why does this book interest you?
+    validations:
+      required: true
+  - type: textarea
+    id: relevance
+    attributes:
+      label: How does the book speak to the challenges of Public Sector Digital?
+    validations:
+      required: true
+  - type: checkboxes
+    id: hosting
+    attributes:
+      label: Hosting Commitment
+      description: By suggesting a book you are offering to host the sessions.
+      options:
+        - label: I am willing to host the bookclub sessions for this book
+          required: true
